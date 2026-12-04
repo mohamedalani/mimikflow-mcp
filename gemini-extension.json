@@ -1,7 +1,7 @@
 {
   "name": "mimikflow",
   "version": "1.1.0",
-  "description": "Work your hot leads from your AI assistant: buying signals, multichannel follow-up (LinkedIn, email, WhatsApp, phone), replies to approve and booked meetings.",
+  "description": "Work your hot leads from your AI assistant: buying signals, multichannel follow-up (LinkedIn, email, WhatsApp), who to call first, replies to approve and booked meetings.",
   "mcpServers": {
     "mimikflow": {
       "url": "https://mimikflow.com/api/mcp",

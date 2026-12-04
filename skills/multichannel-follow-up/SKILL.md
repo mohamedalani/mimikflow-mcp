@@ -11,7 +11,7 @@ metadata:
 
 # Multichannel follow-up
 
-MimikFlow works each prospect on LinkedIn, email, WhatsApp and phone; its AI drafts messages, answers replies and books meetings. Some drafts wait for the user's approval, and some conversations are handed to the user. This skill clears that queue with the user, one decision at a time.
+MimikFlow works each prospect on LinkedIn, email and WhatsApp, and finds phone numbers so the user can call the hottest ones; its AI drafts messages, answers replies and books meetings. Some drafts wait for the user's approval, and some conversations are handed to the user. This skill clears that queue with the user, one decision at a time.
 
 ## The one rule
 
