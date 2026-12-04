@@ -8,6 +8,12 @@ MimikFlow is an AI SDR that finds hot leads (dated buying signals such as fundra
 
 This repository is the public distribution package for the **MimikFlow remote MCP server**: connector manifests, a Claude Code / Codex plugin, and two Agent Skills. It contains no application code.
 
+## Install in one click
+
+[![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_MimikFlow-0098FF?style=flat-square&logo=visualstudiocode&logoColor=white)](https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522mimikflow%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fmimikflow.com%252Fapi%252Fmcp%2522%257D) [![Install in VS Code Insiders](https://img.shields.io/badge/VS_Code_Insiders-Install_MimikFlow-24bfa5?style=flat-square&logo=visualstudiocode&logoColor=white)](https://vscode.dev/redirect?url=vscode-insiders%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522mimikflow%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fmimikflow.com%252Fapi%252Fmcp%2522%257D) [![Add MimikFlow MCP server to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/en/install-mcp?name=mimikflow&config=eyJ1cmwiOiJodHRwczovL21pbWlrZmxvdy5jb20vYXBpL21jcCJ9) [![Add MCP Server mimikflow to LM Studio](https://files.lmstudio.ai/deeplink/mcp-install-dark.svg)](https://lmstudio.ai/install-mcp?name=mimikflow&config=eyJ1cmwiOiJodHRwczovL21pbWlrZmxvdy5jb20vYXBpL21jcCJ9)
+
+Each button opens the app with `https://mimikflow.com/api/mcp` prefilled. You confirm the install, then sign in to MimikFlow (OAuth) the first time a tool runs.
+
 ## Connect
 
 | | |
@@ -48,6 +54,18 @@ npx skills add mohamedalani/mimikflow-mcp
 
 ## Install
 
+### VS Code / GitHub Copilot
+
+[Install in VS Code](https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522mimikflow%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fmimikflow.com%252Fapi%252Fmcp%2522%257D) or [VS Code Insiders](https://vscode.dev/redirect?url=vscode-insiders%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522mimikflow%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fmimikflow.com%252Fapi%252Fmcp%2522%257D), or from a terminal:
+
+```
+code --add-mcp '{"name":"mimikflow","type":"http","url":"https://mimikflow.com/api/mcp"}'
+```
+
+Connector + the two skills as an agent plugin: [Install the MimikFlow plugin in VS Code](https://vscode.dev/redirect?url=vscode%3A%2F%2Fchat-plugin%2Finstall%3Fsource%3Dmohamedalani%252Fmimikflow-mcp%26plugin%3Dmimikflow) (adds this repository as a plugin marketplace after you confirm).
+
+Raw links, for your own buttons: `vscode:mcp/install?%7B%22name%22%3A%22mimikflow%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmimikflow.com%2Fapi%2Fmcp%22%7D` (Insiders: `vscode-insiders:` instead of `vscode:`), and `vscode://chat-plugin/install?source=mohamedalani%2Fmimikflow-mcp&plugin=mimikflow`.
+
 ### Claude Code (plugin: connector + skills)
 
 ```
@@ -69,7 +87,7 @@ Connector only: `codex mcp add mimikflow --url https://mimikflow.com/api/mcp` th
 
 ### Cursor
 
-[Add to Cursor](https://cursor.com/en/install-mcp?name=mimikflow&config=eyJ1cmwiOiJodHRwczovL21pbWlrZmxvdy5jb20vYXBpL21jcCJ9), or add this to `~/.cursor/mcp.json`:
+[![Add MimikFlow MCP server to Cursor](https://cursor.com/deeplink/mcp-install-light.svg)](https://cursor.com/en/install-mcp?name=mimikflow&config=eyJ1cmwiOiJodHRwczovL21pbWlrZmxvdy5jb20vYXBpL21jcCJ9) (deeplink: `cursor://anysphere.cursor-deeplink/mcp/install?name=mimikflow&config=eyJ1cmwiOiJodHRwczovL21pbWlrZmxvdy5jb20vYXBpL21jcCJ9`), or add this to `~/.cursor/mcp.json`:
 
 ```json
 {
@@ -96,6 +114,34 @@ gemini extensions install https://github.com/mohamedalani/mimikflow-mcp
 ```
 
 Then run `/mcp auth mimikflow`.
+
+### LM Studio
+
+[![Add MCP Server mimikflow to LM Studio](https://files.lmstudio.ai/deeplink/mcp-install-light.svg)](https://lmstudio.ai/install-mcp?name=mimikflow&config=eyJ1cmwiOiJodHRwczovL21pbWlrZmxvdy5jb20vYXBpL21jcCJ9) (deeplink: `lmstudio://add_mcp?name=mimikflow&config=eyJ1cmwiOiJodHRwczovL21pbWlrZmxvdy5jb20vYXBpL21jcCJ9`), or add `"mimikflow": { "url": "https://mimikflow.com/api/mcp" }` under `mcpServers` in LM Studio's `mcp.json`. LM Studio opens the MimikFlow sign-in in your browser.
+
+### Goose
+
+Paste this link in your browser to open the Goose installer:
+
+```
+goose://extension?url=https%3A%2F%2Fmimikflow.com%2Fapi%2Fmcp&type=streamable_http&id=mimikflow&name=MimikFlow&description=Hot%20leads%2C%20multichannel%20follow-up%20and%20booked%20meetings
+```
+
+Or for one CLI session: `goose session --with-streamable-http-extension "https://mimikflow.com/api/mcp"`. In Goose Desktop: Extensions > Add custom extension > Remote Extension (Streamable HTTP).
+
+### Other MCP clients
+
+| Client | Where | Entry |
+|---|---|---|
+| Windsurf / Devin Desktop | `~/.codeium/windsurf/mcp_config.json` | `"mcpServers": { "mimikflow": { "serverUrl": "https://mimikflow.com/api/mcp" } }` |
+| Zed | `settings.json` (or Settings > AI > MCP Servers > Add Remote Server) | `"context_servers": { "mimikflow": { "url": "https://mimikflow.com/api/mcp" } }` |
+| JetBrains AI Assistant | Settings > Tools > AI Assistant > Model Context Protocol | No OAuth sign-in there yet, so use the bridge: `"mimikflow": { "command": "npx", "args": ["-y", "mcp-remote", "https://mimikflow.com/api/mcp"] }` |
+| Warp | Settings > Agents > MCP servers > + Add > Streamable HTTP | `{ "mimikflow": { "url": "https://mimikflow.com/api/mcp" } }` |
+| Raycast | Install MCP Server command, transport HTTP (Raycast asks you to sign in) | URL `https://mimikflow.com/api/mcp` |
+| Msty Studio | Toolbox > Tools > Add New Tool > HTTP, authentication OAuth | URL `https://mimikflow.com/api/mcp` |
+| BoltAI | Settings > Connectors > Add connector, authentication OAuth / Sign In | URL `https://mimikflow.com/api/mcp` |
+| LibreChat | `librechat.yaml` | `mcpServers: { mimikflow: { type: streamable-http, url: "https://mimikflow.com/api/mcp", requiresOAuth: true } }` |
+| Open WebUI | Admin Settings > Integrations > External Tool Servers > + Add Connection, type MCP (Streamable HTTP), auth OAuth 2.1 | URL `https://mimikflow.com/api/mcp` |
 
 ### Claude, ChatGPT and other clients
 
