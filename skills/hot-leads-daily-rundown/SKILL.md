@@ -11,7 +11,7 @@ metadata:
 
 # Hot leads daily rundown
 
-MimikFlow is an AI SDR: it finds hot leads (dated buying signals such as fundraising, hiring or a new role; people who reacted to the user's posts or a competitor's; profile visitors) and works them across LinkedIn, email and WhatsApp, finds their phone numbers for a call list until a meeting is booked. This skill turns that account into a short morning brief. It only reads.
+MimikFlow is an AI SDR: it finds hot leads (dated buying signals such as fundraising, hiring or a new role; people who reacted to the user's posts or a competitor's; profile visitors) and works them across LinkedIn, email and WhatsApp, finds their phone numbers for a call list, and books the meetings. This skill turns that account into a short morning brief. It only reads.
 
 ## Before you start
 
