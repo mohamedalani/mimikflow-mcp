@@ -1,10 +1,12 @@
 {
   "name": "mimikflow",
+  "displayName": "MimikFlow",
   "description": "Work your hot leads from your AI assistant: buying signals, multichannel follow-up (LinkedIn, email, WhatsApp, phone), replies to approve and booked meetings.",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "author": {
     "name": "DanMind SASU",
-    "email": "hello@mimikflow.com"
+    "email": "hello@mimikflow.com",
+    "url": "https://mimikflow.com"
   },
   "homepage": "https://mimikflow.com/features/mcp",
   "repository": "https://github.com/mohamedalani/mimikflow-mcp",
@@ -13,17 +15,13 @@
     "hot-leads",
     "buying-signals",
     "multichannel",
-    "linkedin",
-    "email",
-    "whatsapp",
     "ai-sdr",
     "lead-generation",
-    "mcp"
-  ],
-  "mcpServers": {
-    "mimikflow": {
-      "type": "http",
-      "url": "https://mimikflow.com/api/mcp"
-    }
-  }
+    "sales",
+    "email",
+    "whatsapp",
+    "linkedin",
+    "mcp",
+    "skills"
+  ]
 }
