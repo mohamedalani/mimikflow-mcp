@@ -2,7 +2,7 @@
   "name": "mimikflow",
   "displayName": "MimikFlow",
   "description": "Work your hot leads from your AI assistant: buying signals, multichannel follow-up (LinkedIn, email, WhatsApp, phone), replies to approve and booked meetings.",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "author": {
     "name": "DanMind SASU",
     "email": "hello@mimikflow.com",
@@ -23,5 +23,11 @@
     "linkedin",
     "mcp",
     "skills"
-  ]
+  ],
+  "mcpServers": {
+    "mimikflow": {
+      "type": "http",
+      "url": "https://mimikflow.com/api/mcp"
+    }
+  }
 }

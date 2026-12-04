@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "mimikflow",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Work your hot leads from your AI assistant: buying signals, multichannel follow-up (LinkedIn, email, WhatsApp, phone), replies to approve and booked meetings.",
   "author": {
     "name": "DanMind SASU",

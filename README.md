@@ -110,10 +110,9 @@ A MimikFlow account: Pro, Pro Plus or Agence plan, or the 14-day free trial (no 
 | Path | Used by |
 |---|---|
 | `server.json` | Official MCP registry |
-| `plugin.json`, `mcp.json` | Portable [Agent Plugins](https://agent-plugins.org) manifest (GitHub Copilot CLI, Codex) |
+| `plugin.json`, `mcp.json` | Portable [Agent Plugins](https://agent-plugins.org) manifest and MCP config (GitHub Copilot CLI, Codex) |
 | `.claude-plugin/` | Claude Code marketplace + plugin manifest (plugin root = repo root) |
 | `.codex-plugin/plugin.json`, `.agents/plugins/marketplace.json` | Codex plugin and marketplace |
-| `.mcp.json` | MCP server config shared by the Claude Code and Codex plugins |
 | `skills/` | Agent Skills |
 | `.cursor-plugin/`, `plugins/mimikflow/` | Cursor plugin |
 | `gemini-extension.json` | Gemini CLI extension |
