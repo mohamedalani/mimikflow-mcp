@@ -1,11 +1,26 @@
 {
   "name": "mimikflow",
-  "description": "Supervise and steer your MimikFlow LinkedIn prospecting from your AI assistant.",
-  "version": "1.0.0",
+  "description": "Run your LinkedIn prospecting from your AI assistant: campaigns, prospect search, drafts to approve, replies and booked meetings.",
+  "version": "1.1.0",
   "author": {
     "name": "DanMind SASU",
     "email": "hello@mimikflow.com"
   },
-  "homepage": "https://mimikflow.com/fonctionnalites/mcp",
-  "license": "Proprietary"
+  "homepage": "https://mimikflow.com/features/mcp",
+  "repository": "https://github.com/mohamedalani/mimikflow-mcp",
+  "license": "MIT",
+  "keywords": [
+    "linkedin",
+    "prospecting",
+    "sales",
+    "ai-sdr",
+    "lead-generation",
+    "mcp"
+  ],
+  "mcpServers": {
+    "mimikflow": {
+      "type": "http",
+      "url": "https://mimikflow.com/api/mcp"
+    }
+  }
 }

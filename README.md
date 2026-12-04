@@ -38,6 +38,23 @@ Works with any MCP client: Claude, ChatGPT, Cursor, Claude Code, Gemini CLI.
 
 A MimikFlow account on the Pro or Agence plan (the free trial is Pro-level and works too).
 
+## Install in Claude Code
+
+```
+/plugin marketplace add mohamedalani/mimikflow-mcp
+/plugin install mimikflow@mimikflow
+```
+
+Or directly: `claude mcp add --transport http mimikflow https://mimikflow.com/api/mcp`
+
+## Install in Gemini CLI
+
+```
+gemini extensions install https://github.com/mohamedalani/mimikflow-mcp
+```
+
+Then run `/mcp auth mimikflow`.
+
 ## License
 
-Proprietary. See https://mimikflow.com/terms
+The manifests in this repository are MIT licensed (see LICENSE). The MimikFlow service itself is proprietary: https://mimikflow.com/terms

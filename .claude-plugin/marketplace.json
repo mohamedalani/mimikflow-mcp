@@ -1,0 +1,20 @@
+{
+  "name": "mimikflow",
+  "owner": {
+    "name": "DanMind SASU",
+    "email": "hello@mimikflow.com"
+  },
+  "metadata": {
+    "description": "MimikFlow connector for Claude Code: LinkedIn prospecting from your assistant",
+    "version": "1.1.0"
+  },
+  "plugins": [
+    {
+      "name": "mimikflow",
+      "source": "./plugins/mimikflow",
+      "description": "Run your LinkedIn prospecting from your AI assistant: campaigns, prospect search, drafts to approve, replies and booked meetings.",
+      "category": "productivity",
+      "homepage": "https://mimikflow.com/features/mcp"
+    }
+  ]
+}
