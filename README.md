@@ -4,7 +4,7 @@
 
 Homepage: https://mimikflow.com/features/mcp (EN) - https://mimikflow.com/fonctionnalites/mcp (FR)
 
-MimikFlow is an AI SDR that finds hot leads (dated buying signals such as fundraising, hiring or a new role, people engaging with your posts or your competitors' posts, profile visitors) and works them across LinkedIn, email and WhatsApp, finds their phone numbers for a call list until the meeting is booked. An AI setter answers replies, handles objections and books meetings into your calendar.
+MimikFlow is an AI SDR that finds hot leads (dated buying signals such as fundraising, hiring or a new role, people engaging with your posts or your competitors' posts, profile visitors) and works them across LinkedIn, email and WhatsApp, finds their phone numbers for a call list, and books the meetings. An AI setter answers replies, handles objections and books meetings into your calendar.
 
 This repository is the public distribution package for the **MimikFlow remote MCP server**: connector manifests, a Claude Code / Codex plugin, and two Agent Skills. It contains no application code.
 

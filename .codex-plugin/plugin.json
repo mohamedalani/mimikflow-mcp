@@ -27,7 +27,7 @@
   "interface": {
     "displayName": "MimikFlow",
     "shortDescription": "Work your hot leads",
-    "longDescription": "MimikFlow is an AI SDR that finds hot leads (dated buying signals such as fundraising, hiring or a new role, people engaging with your posts or your competitors' posts, profile visitors) and works them across LinkedIn, email and WhatsApp, finds their phone numbers for a call list until the meeting is booked. This plugin connects the MimikFlow remote MCP server (OAuth) and adds two skills: a daily hot-leads rundown and a multichannel follow-up that asks for confirmation before anything is sent. Requires a MimikFlow account (paid plans, 14-day free trial).",
+    "longDescription": "MimikFlow is an AI SDR that finds hot leads (dated buying signals such as fundraising, hiring or a new role, people engaging with your posts or your competitors' posts, profile visitors) and works them across LinkedIn, email and WhatsApp, finds their phone numbers for a call list, and books the meetings. This plugin connects the MimikFlow remote MCP server (OAuth) and adds two skills: a daily hot-leads rundown and a multichannel follow-up that asks for confirmation before anything is sent. Requires a MimikFlow account (paid plans, 14-day free trial).",
     "developerName": "DanMind SASU",
     "category": "Productivity",
     "capabilities": [
