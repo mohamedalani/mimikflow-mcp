@@ -40,7 +40,7 @@ Two skills in [`skills/`](skills/), in the [Agent Skills](https://agentskills.io
 | [`hot-leads-daily-rundown`](skills/hot-leads-daily-rundown/SKILL.md) | Morning brief: hot leads and why, who to call, drafts to approve, conversations waiting for you, today's meetings. Read-only. |
 | [`multichannel-follow-up`](skills/multichannel-follow-up/SKILL.md) | Work the approval inbox and replies on LinkedIn, email and WhatsApp, log call outcomes. Asks for explicit confirmation before anything is sent or any credit is spent. |
 
-They ship inside the Claude Code and Codex plugins below. To install only the skills in any agent that supports them:
+They ship inside the Claude Code, Codex and GitHub Copilot CLI plugins below. To install only the skills in any agent that supports them:
 
 ```
 npx skills add mohamedalani/mimikflow-mcp
@@ -81,6 +81,14 @@ Connector only: `codex mcp add mimikflow --url https://mimikflow.com/api/mcp` th
 
 Cursor opens the OAuth screen on first use. A Cursor plugin manifest is also in [`.cursor-plugin/`](.cursor-plugin/).
 
+### GitHub Copilot CLI (plugin: connector + skills)
+
+```
+copilot plugin install mohamedalani/mimikflow-mcp
+```
+
+The plugin registers the remote server `https://mimikflow.com/api/mcp` (OAuth 2.1) and the two skills.
+
 ### Gemini CLI
 
 ```
@@ -102,6 +110,7 @@ A MimikFlow account: Pro, Pro Plus or Agence plan, or the 14-day free trial (no 
 | Path | Used by |
 |---|---|
 | `server.json` | Official MCP registry |
+| `plugin.json`, `mcp.json` | Portable [Agent Plugins](https://agent-plugins.org) manifest (GitHub Copilot CLI, Codex) |
 | `.claude-plugin/` | Claude Code marketplace + plugin manifest (plugin root = repo root) |
 | `.codex-plugin/plugin.json`, `.agents/plugins/marketplace.json` | Codex plugin and marketplace |
 | `.mcp.json` | MCP server config shared by the Claude Code and Codex plugins |
