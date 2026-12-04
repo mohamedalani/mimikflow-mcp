@@ -1,6 +1,6 @@
 {
   "name": "mimikflow",
-  "description": "Run your LinkedIn prospecting from your AI assistant: campaigns, prospect search, drafts to approve, replies and booked meetings.",
+  "description": "Work your hot leads from your AI assistant: buying signals, multichannel follow-up (LinkedIn, email, WhatsApp, phone), replies to approve and booked meetings.",
   "version": "1.1.0",
   "author": {
     "name": "DanMind SASU",
@@ -9,9 +9,12 @@
   "homepage": "https://mimikflow.com/features/mcp",
   "license": "MIT",
   "keywords": [
+    "hot-leads",
+    "buying-signals",
+    "multichannel",
     "linkedin",
-    "prospecting",
-    "sales",
+    "email",
+    "whatsapp",
     "ai-sdr",
     "lead-generation",
     "mcp"

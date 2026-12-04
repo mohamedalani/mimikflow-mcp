@@ -2,7 +2,7 @@
 
 Homepage: https://mimikflow.com/fonctionnalites/mcp
 
-MimikFlow automates the full B2B LinkedIn prospecting cycle: it finds prospects, sends invitations, writes the first message, follows up and books meetings into your calendar.
+MimikFlow is an AI SDR that finds hot leads (dated buying signals such as fundraising, hiring or a new role, people engaging with your posts or your competitors' posts, profile visitors) and works them across LinkedIn, email, WhatsApp and phone. An AI setter answers replies, handles objections and books meetings into your calendar.
 
 This repository is the public distribution manifest for the **MimikFlow remote MCP server**. It contains no application code: only the connector metadata required by MCP clients and directories.
 
@@ -27,6 +27,8 @@ It turns your AI assistant into a control tower for the machine you already run:
 - **Decide**: pending drafts, escalations, conversations waiting for a human reply.
 - **Understand**: read prospect conversations, inspect won and lost threads.
 - **Configure**: adjust targeting, campaign profile and pipeline settings.
+- **Hot leads**: see who is hot right now and why (buying signal, engagement), and who to call first.
+- **Multichannel**: follow a prospect across LinkedIn, email, WhatsApp and phone from one thread.
 - **Feed**: search prospects and add them to a campaign.
 - **Schedule**: list meetings, snooze a lead, hand a thread back to the AI.
 

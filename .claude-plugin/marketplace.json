@@ -12,7 +12,7 @@
     {
       "name": "mimikflow",
       "source": "./plugins/mimikflow",
-      "description": "Run your LinkedIn prospecting from your AI assistant: campaigns, prospect search, drafts to approve, replies and booked meetings.",
+      "description": "Work your hot leads from your AI assistant: buying signals, multichannel follow-up (LinkedIn, email, WhatsApp, phone), replies to approve and booked meetings.",
       "category": "productivity",
       "homepage": "https://mimikflow.com/features/mcp"
     }
