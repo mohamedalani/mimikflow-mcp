@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "MimikFlow for Claude Code: hot leads, multichannel follow-up and booked meetings from your assistant (MCP connector + skills)",
-    "version": "1.3.1"
+    "version": "1.3.2"
   },
   "plugins": [
     {

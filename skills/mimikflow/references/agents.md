@@ -62,7 +62,7 @@ price from `get_account_overview` > `subscription`, and the plan page
 
 1. `list_agents`: what exists, where it is plugged, the catalogue of
    moments and inputs.
-2. `manage_agent` action=add with the kind. For a skill, write its
+2. `add_agent` with the kind. For a skill, write its
    SKILL.md with the user: what to look at, what to bring back, in one or
    two sentences, and when to leave a prospect out. Show it before saving.
 3. `plug_agent` on a campaign and a moment: `first_message` (before the
@@ -70,8 +70,11 @@ price from `get_account_overview` > `subscription`, and the plan page
    reminder) or `reply` (before the AI answers; the agent then has minutes).
    `instructions` is the user's brief for this campaign; `wait_minutes` how
    long a prospect waits for the touch.
-4. `test_agent` on 3 real recent prospects: nothing is sent. Show the
-   touches, adjust the brief, then let it run.
+4. `start_agent_test` on 3 real recent prospects: nothing is sent. If it is
+   not done yet, `get_agent_test_results` with its `test_id`. Show the
+   touches, adjust the brief (`plug_agent` again), then let it run. Later:
+   `pause_agent`, `resume_agent`, `update_agent`, `unplug_agent`,
+   `remove_agent`.
 
 Webhook: give the signing secret to the user at once, it is shown only once.
 
