@@ -9,6 +9,7 @@
     "url": "https://mimikflow.com"
   },
   "homepage": "https://mimikflow.com/features/mcp",
+  "privacyPolicyUrl": "https://mimikflow.com/privacy",
   "repository": "https://github.com/mohamedalani/mimikflow-mcp",
   "license": "MIT",
   "keywords": [
