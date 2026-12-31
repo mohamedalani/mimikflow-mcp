@@ -7,7 +7,7 @@ This is a **remote** MCP server. There is nothing to build and no package to ins
 - URL: `https://mimikflow.com/api/mcp`
 - Transport: Streamable HTTP
 - Authentication: OAuth 2.1 (PKCE S256), discovered automatically from the server
-- Requirements: a MimikFlow account on Pro or Agence (the free trial works too)
+- Requirements: a MimikFlow account on Pro, Pro Plus or Agence (the free trial works too)
 
 ## Add it to your MCP client
 
